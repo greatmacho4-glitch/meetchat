@@ -1,0 +1,200 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-card-border: hsl(var(--card-border));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-popover-border: hsl(var(--popover-border));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-primary-border: var(--primary-border);
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-secondary-border: var(--secondary-border);
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-muted-border: var(--muted-border);
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-accent-border: var(--accent-border);
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-destructive-border: var(--destructive-border);
+
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-primary-border: var(--sidebar-primary-border);
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-accent-border: var(--sidebar-accent-border);
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  --font-sans: var(--app-font-sans);
+  --font-serif: var(--app-font-serif);
+  --font-mono: var(--app-font-mono);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --app-font-sans: 'Inter', system-ui, sans-serif;
+  --app-font-serif: Georgia, serif;
+  --app-font-mono: 'JetBrains Mono', 'Fira Code', Menlo, monospace;
+  --radius: .625rem;
+
+  /* ── Professional dark palette ── */
+  --background: 220 25% 8%;
+  --foreground: 215 25% 95%;
+  --card: 220 20% 11%;
+  --card-foreground: 215 25% 95%;
+  --popover: 220 20% 11%;
+  --popover-foreground: 215 25% 95%;
+  /* Blue-indigo primary — professional, not neon */
+  --primary: 230 70% 58%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 18% 16%;
+  --secondary-foreground: 215 20% 80%;
+  --muted: 220 18% 14%;
+  --muted-foreground: 215 15% 52%;
+  --accent: 220 18% 16%;
+  --accent-foreground: 215 25% 90%;
+  --destructive: 0 65% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 18% 18%;
+  --input: 220 18% 14%;
+  --ring: 230 70% 58%;
+
+  --sidebar: 220 25% 8%;
+  --sidebar-foreground: 215 25% 95%;
+  --sidebar-border: 220 18% 16%;
+  --sidebar-primary: 230 70% 58%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 18% 16%;
+  --sidebar-accent-foreground: 215 25% 90%;
+  --sidebar-ring: 230 70% 58%;
+
+  --chart-1: 230 70% 58%;
+  --chart-2: 160 60% 45%;
+  --chart-3: 340 65% 55%;
+  --chart-4: 40 75% 55%;
+  --chart-5: 200 65% 55%;
+}
+
+.dark {
+  --background: 220 25% 8%;
+  --foreground: 215 25% 95%;
+  --card: 220 20% 11%;
+  --card-foreground: 215 25% 95%;
+  --popover: 220 20% 11%;
+  --popover-foreground: 215 25% 95%;
+  --primary: 230 70% 58%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 18% 16%;
+  --secondary-foreground: 215 20% 80%;
+  --muted: 220 18% 14%;
+  --muted-foreground: 215 15% 52%;
+  --accent: 220 18% 16%;
+  --accent-foreground: 215 25% 90%;
+  --destructive: 0 65% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 18% 18%;
+  --input: 220 18% 14%;
+  --ring: 230 70% 58%;
+
+  --sidebar: 220 25% 8%;
+  --sidebar-foreground: 215 25% 95%;
+  --sidebar-border: 220 18% 16%;
+  --sidebar-primary: 230 70% 58%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 18% 16%;
+  --sidebar-accent-foreground: 215 25% 90%;
+  --sidebar-ring: 230 70% 58%;
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply font-sans antialiased bg-background text-foreground; }
+}
+
+/* ── AI orb ──────────────────────────────────────────────────────────────── */
+@keyframes orb-pulse {
+  0%   { transform: scale(0.95); box-shadow: 0 0 20px rgba(80,100,240,0.35), 0 0 50px rgba(100,80,220,0.2); }
+  50%  { transform: scale(1.06); box-shadow: 0 0 35px rgba(80,100,240,0.7), 0 0 80px rgba(100,80,220,0.5), 0 0 120px rgba(255,255,255,0.1); }
+  100% { transform: scale(0.95); box-shadow: 0 0 20px rgba(80,100,240,0.35), 0 0 50px rgba(100,80,220,0.2); }
+}
+@keyframes orb-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.glowing-orb {
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #e0e8ff, #4f65f0, #1a237e);
+  animation: orb-pulse 3s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+.glowing-orb::after {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(255,255,255,0.25) 90deg, transparent 180deg);
+  animation: orb-spin 4s linear infinite;
+}
+
+/* ── Emoji reaction float ────────────────────────────────────────────────── */
+@keyframes reaction-float {
+  0%   { transform: translateY(0) scale(0.7);   opacity: 0; }
+  10%  { transform: translateY(-24px) scale(1.4); opacity: 1; }
+  80%  { transform: translateY(-160px) scale(1.1); opacity: 1; }
+  100% { transform: translateY(-210px) scale(0.9); opacity: 0; }
+}
+.reaction-float {
+  animation: reaction-float 3.5s ease-out forwards;
+  pointer-events: none;
+  user-select: none;
+  position: absolute;
+  bottom: 0;
+  font-size: 2.4rem;
+  line-height: 1;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+}
+
+/* ── Waiting room pulse ───────────────────────────────────────────────────── */
+@keyframes waiting-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(0.98); }
+  50%       { opacity: 1;   transform: scale(1.02); }
+}
+.waiting-pulse { animation: waiting-pulse 2s ease-in-out infinite; }
